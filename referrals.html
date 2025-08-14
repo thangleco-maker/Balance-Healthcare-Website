@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Referrals | Balance Healthcare</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="images/website logo-04.png" alt="balance healthcare logo">
+                <h1>balance<br>healthcare</h1>
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="services.html">Services</a>
+                <a href="faq.html">FAQ</a>
+                <a href="contact.html">Connect</a>
+                <a href="referrals.html" class="referral-btn active">Make a Referral</a>
+            </div>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="referral-info">
+            <div class="container">
+                <div class="referral-grid">
+                    <div class="referral-text">
+                        <h2>Making a Referral</h2>
+                        <p>Know someone that could benefit from our services?</p>
+                        <p>Simply fill out our referral form and we'll be in touch to discuss.</p>
+                        <div class="process-steps">
+                            <div class="step">
+                                <div class="step-number">1</div>
+                                <div class="step-content">
+                                    <h3>Complete the Referral Form</h3>
+                                    <p>Fill out our comprehensive referral form with patient details and clinical information.</p>
+                                </div>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">2</div>
+                                <div class="step-content">
+                                    <h3>Submit the Form</h3>
+                                    <p>Submit the form electronically or via fax. We'll process it within 24 hours.</p>
+                                </div>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">3</div>
+                                <div class="step-content">
+                                    <h3>Initial Assessment</h3>
+                                    <p>Our physiotherapist will contact the patient to schedule an initial assessment.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="referral-form-section">
+            <div class="container">
+                <div class="referral-form-container">
+                    <h2>Referral Form</h2>
+                    <form class="referral-form" id="referralForm">
+                        <div class="form-section">
+                            <h3>Client Information</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="patientName">Full Name</label>
+                                    <input type="text" id="patientName" name="patientName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="patientDOB">Date of Birth</label>
+                                    <input type="date" id="patientDOB" name="patientDOB" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="patientAddress">Address</label>
+                                    <textarea id="patientAddress" name="patientAddress" required></textarea>
+                                </div>
+                                <div class="form-group">
+                                    <label for="patientPhone">Phone Number</label>
+                                    <input type="tel" id="patientPhone" name="patientPhone" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="fundingType">Type of Funding</label>
+                                <select id="fundingType" name="fundingType" required>
+                                    <option value="">Select an option</option>
+                                    <option value="homeCare">Home Care Package</option>
+                                    <option value="ndis">NDIS</option>
+                                    <option value="private">Private / Self-funded</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label>Service Required</label>
+                                    <div class="checkbox-group">
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="physiotherapy" name="services" value="physiotherapy">
+                                            <label for="physiotherapy">Physiotherapy</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="occupationalTherapy" name="services" value="occupationalTherapy">
+                                            <label for="occupationalTherapy">Occupational Therapy</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="podiatry" name="services" value="podiatry">
+                                            <label for="podiatry">Podiatry</label>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label>Frequency Required</label>
+                                    <div class="checkbox-group">
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="weekly" name="frequency" value="weekly">
+                                            <label for="weekly">Weekly</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="fortnightly" name="frequency" value="fortnightly">
+                                            <label for="fortnightly">Fortnightly</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="monthly" name="frequency" value="monthly">
+                                            <label for="monthly">Monthly</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="notSure" name="frequency" value="notSure">
+                                            <label for="notSure">Not sure</label>
+                                        </div>
+                                        <div class="checkbox-item">
+                                            <input type="checkbox" id="otherFrequency" name="frequency" value="other">
+                                            <label for="otherFrequency">Other</label>
+                                            <input type="text" id="otherFrequencyText" name="otherFrequencyText" placeholder="Please specify">
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="reasonForReferral">Reason(s) for Referral</label>
+                                <textarea id="reasonForReferral" name="reasonForReferral" required></textarea>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h3>Referrer Information</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="referrerName">Full Name</label>
+                                    <input type="text" id="referrerName" name="referrerName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="referrerTitle">Title</label>
+                                    <input type="text" id="referrerTitle" name="referrerTitle" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="referrerPhone">Phone Number</label>
+                                <input type="tel" id="referrerPhone" name="referrerPhone" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="referrerEmail">Email Address</label>
+                                <input type="email" id="referrerEmail" name="referrerEmail" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="referrerAddress">Address</label>
+                                <textarea id="referrerAddress" name="referrerAddress" required></textarea>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="submit-button">Submit Referral</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="referral-cta">
+            <h2>Need More Information?</h2>
+            <p>Contact us to discuss your referral or learn more about our balanced approach to care.</p>
+            <a href="contact.html" class="cta-button">Contact Us</a>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <p>hello@balancehealthcare.com.au</p>
+                <p>0402 690 298</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 Balance Healthcare. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html> 

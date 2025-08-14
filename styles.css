@@ -1,0 +1,1540 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
+
+/* Global Styles */
+:root {
+    --primary-color: #A8A58A;
+    --primary-dark: #8B8873;
+    --secondary-color: #D4D1BB;
+    --accent-color: #5C5B4E;
+    --text-color: #333333;
+    --light-gray: #F5F5F0;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+}
+
+/* Navigation */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 2%;
+    background-color: #A8A58A;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo img {
+    height: 90px;
+    width: auto;
+    background-color: transparent;
+    padding: 5px;
+}
+
+.logo h1 {
+    font-family: 'Optima', 'Palatino', 'Georgia', serif;
+    font-size: 2.5rem;
+    color: var(--white);
+    margin: 0;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+    text-transform: lowercase;
+    line-height: 0.95;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    font-family: 'Poppins', sans-serif;
+}
+
+.nav-links a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 400;
+    transition: color 0.3s ease;
+    font-family: 'Poppins', sans-serif;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #ffffff;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
+.nav-links .referral-btn {
+    background-color: #ffffff;
+    color: var(--primary-color);
+    padding: 0.5rem 1rem;
+    border-radius: 25px;
+    font-weight: 500;
+    font-family: 'Poppins', sans-serif;
+    text-decoration: none;
+}
+
+.nav-links .referral-btn:hover {
+    background-color: var(--primary-dark);
+    color: var(--white);
+    text-decoration: none;
+}
+
+.nav-links .referral-btn.active {
+    color: #A8A58A;
+    background-color: #ffffff;
+    text-decoration: none;
+}
+
+.nav-links .referral-btn.active:hover {
+    background-color: var(--primary-dark);
+    color: var(--white);
+    text-decoration: none;
+}
+
+.mobile-menu {
+    display: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: var(--white);
+}
+
+/* Hero Section */
+.hero {
+    background-color: var(--white);
+    padding: 12rem 5% 4rem;
+}
+
+.hero-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+
+.hero-left h1 {
+    font-size: 3.5rem;
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    font-weight: 300;
+    max-width: 500px;
+}
+
+.hero-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+}
+
+.hero-right p {
+    font-size: 1.2rem;
+    color: var(--text-color);
+    margin-bottom: 2rem;
+    max-width: 600px;
+    text-align: right;
+}
+
+.hero-right .cta-button {
+    display: inline-block;
+    padding: 1rem 2rem;
+    background-color: #6E6D5E;
+    color: var(--white);
+    text-decoration: none;
+    border-radius: 25px;
+    transition: background-color 0.3s ease;
+    text-align: right;
+}
+
+.hero-right .cta-button:hover {
+    background-color: var(--primary-dark);
+}
+
+/* Features Section */
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    padding: 5rem 5%;
+    background-color: var(--light-gray);
+}
+
+.feature-card {
+    text-align: center;
+    padding: 2rem;
+    background-color: var(--white);
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(168, 165, 138, 0.2);
+}
+
+.feature-card i {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+/* Services Preview */
+.services-preview {
+    padding: 5rem 5%;
+    text-align: center;
+}
+
+.services-preview h2 {
+    margin-bottom: 3rem;
+    color: var(--primary-color);
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.service-item {
+    padding: 2rem;
+    background-color: var(--light-gray);
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.service-item:hover {
+    transform: translateY(-5px);
+}
+
+/* Footer */
+footer {
+    background-color: var(--white);
+    color: #aaa88c;
+    padding: 1.5rem 5% 0.75rem;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 1rem;
+}
+
+.footer-section {
+    font-size: 0.85rem;
+    text-align: right;
+}
+
+.footer-section p {
+    font-size: 0.85rem;
+    margin-bottom: 0.3rem;
+    opacity: 0.8;
+}
+
+.social-links {
+    display: flex;
+    gap: 1rem;
+    margin-top: 0.3rem;
+    justify-content: flex-end;
+}
+
+.social-links a {
+    color: #aaa88c;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+    opacity: 0.8;
+}
+
+.social-links a:hover {
+    color: var(--primary-color);
+    opacity: 1;
+}
+
+.footer-bottom {
+    text-align: right;
+    padding-top: 1rem;
+    border-top: 1px solid rgba(170, 168, 140, 0.1);
+    font-size: 0.7rem;
+    opacity: 0.8;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none;
+    }
+
+    .mobile-menu {
+        display: block;
+    }
+
+    .hero {
+        padding: 8rem 5% 3rem;
+    }
+
+    .hero-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .hero-left h1 {
+        font-size: 2.5rem;
+        max-width: 100%;
+    }
+
+    .hero-right {
+        align-items: center;
+    }
+
+    .hero-right p {
+        font-size: 1.1rem;
+        max-width: 100%;
+        text-align: left;
+    }
+
+    .hero-right .cta-button {
+        text-align: center;
+        margin: 0 auto;
+        display: block;
+    }
+
+    .logo h1 {
+        font-size: 1.75rem;
+        line-height: 0.95;
+    }
+    
+    .logo img {
+        height: 60px;
+    }
+    
+    .navbar {
+        padding: 1rem 2%;
+    }
+
+    .footer-content {
+        justify-content: center;
+    }
+
+    .footer-section {
+        text-align: center;
+    }
+
+    .social-links {
+        justify-content: center;
+    }
+}
+
+/* Form Styles */
+.form-container {
+    max-width: 600px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: var(--white);
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--primary-color);
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.form-group textarea {
+    height: 150px;
+    resize: vertical;
+}
+
+.submit-button {
+    background-color: var(--accent-color);
+    color: var(--white);
+    padding: 0.5rem 2rem;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 500;
+    font-family: 'Poppins', sans-serif;
+    transition: background-color 0.3s ease;
+}
+
+.submit-button:hover {
+    background-color: var(--primary-dark);
+}
+
+.form-group select {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-family: inherit;
+    color: #333;
+    background-color: #fff;
+    cursor: pointer;
+    appearance: none;
+    background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+    background-repeat: no-repeat;
+    background-position: right 0.8rem center;
+    background-size: 1.2rem;
+}
+
+.form-group select:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.1);
+}
+
+.form-group select:hover {
+    border-color: var(--primary-color);
+}
+
+.form-group select option {
+    padding: 0.8rem;
+    font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+    .form-group select {
+        padding: 0.7rem;
+        font-size: 0.9rem;
+    }
+}
+
+/* About Page Styles */
+.about-hero {
+    height: 60vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1579684385127-1ef15d508118?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--white);
+    margin-top: 60px;
+}
+
+.about-content {
+    max-width: 800px;
+    padding: 0 1rem;
+}
+
+.about-content h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.about-content p {
+    font-size: 1.2rem;
+}
+
+.about-section {
+    padding: 5rem 5%;
+    background-color: var(--light-gray);
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.about-text h2 {
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+}
+
+.about-text p {
+    margin-bottom: 2rem;
+}
+
+.about-text ul {
+    list-style-type: none;
+    margin-bottom: 2rem;
+}
+
+.about-text ul li {
+    margin-bottom: 1rem;
+    padding-left: 2rem;
+    position: relative;
+}
+
+.about-text ul li:before {
+    content: "•";
+    color: var(--primary-color);
+    position: absolute;
+    left: 0;
+}
+
+.about-image img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.team-section {
+    padding: 5rem 5%;
+    text-align: center;
+}
+
+.team-section h2 {
+    color: var(--primary-color);
+    margin-bottom: 3rem;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.team-member {
+    background-color: var(--white);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.team-member:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(168, 165, 138, 0.2);
+}
+
+.team-member img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+    object-fit: cover;
+}
+
+.team-member h3 {
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.team-member p {
+    color: var(--secondary-color);
+}
+
+/* Responsive Design for About Page */
+@media (max-width: 768px) {
+    .about-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .about-content h1 {
+        font-size: 2rem;
+    }
+
+    .about-content p {
+        font-size: 1rem;
+    }
+
+    .team-member img {
+        width: 150px;
+        height: 150px;
+    }
+}
+
+/* Services Page Styles */
+.services-hero {
+    height: 60vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1579684385127-1ef15d508118?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--white);
+    margin-top: 60px;
+}
+
+.services-content {
+    max-width: 800px;
+    padding: 0 1rem;
+}
+
+.services-content h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.services-content p {
+    font-size: 1.2rem;
+}
+
+.services-grid-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    padding: 5rem 5%;
+    background-color: var(--light-gray);
+}
+
+.service-card {
+    background-color: var(--white);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(168, 165, 138, 0.2);
+}
+
+.service-card i {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+}
+
+.service-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.service-card p {
+    margin-bottom: 1.5rem;
+    line-height: 1.6;
+}
+
+.service-card ul {
+    list-style-type: none;
+}
+
+.service-card ul li {
+    margin-bottom: 0.5rem;
+    padding-left: 1.5rem;
+    position: relative;
+}
+
+.service-card ul li:before {
+    content: "→";
+    color: var(--primary-color);
+    position: absolute;
+    left: 0;
+}
+
+.service-cta {
+    text-align: center;
+    padding: 5rem 5%;
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+.service-cta h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.service-cta p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+/* Responsive Design for Services Page */
+@media (max-width: 768px) {
+    .services-content h1 {
+        font-size: 2rem;
+    }
+
+    .services-content p {
+        font-size: 1rem;
+    }
+
+    .service-cta h2 {
+        font-size: 2rem;
+    }
+
+    .service-cta p {
+        font-size: 1rem;
+    }
+}
+
+/* Contact Page Styles */
+.contact-hero {
+    height: 60vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1579684385127-1ef15d508118?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--white);
+    margin-top: 60px;
+}
+
+.contact-content {
+    max-width: 800px;
+    padding: 0 1rem;
+}
+
+.contact-content h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.contact-content p {
+    font-size: 1.2rem;
+}
+
+.contact-section {
+    padding: 8rem 5% 5rem;
+    background-color: var(--light-gray);
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    max-width: 1200px;
+    margin: 2rem auto 0;
+}
+
+.contact-info h2 {
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    padding-top: 2rem;
+    font-size: 2.5rem;
+}
+
+.contact-info > p {
+    margin-bottom: 1rem;
+    line-height: 1.6;
+}
+
+.contact-info > p:last-of-type {
+    margin-bottom: 2.5rem;
+}
+
+.contact-info a {
+    color: var(--primary-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-info a:hover {
+    color: var(--primary-dark);
+}
+
+.info-item {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 2rem;
+}
+
+.info-item h3 {
+    font-size: 1rem;
+    color: var(--primary-color);
+    margin-bottom: 0.3rem;
+}
+
+.info-item p {
+    font-size: 0.9rem;
+    color: var(--text-color);
+    line-height: 1.4;
+}
+
+.contact-form-container {
+    background-color: var(--white);
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    margin-top: 6rem;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.3rem;
+    color: var(--text-color);
+    font-size: 0.9rem;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 0.5rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 0.9rem;
+}
+
+.form-group textarea {
+    height: 120px;
+    resize: vertical;
+}
+
+.submit-button {
+    margin-top: 0.5rem;
+}
+
+.map-section {
+    padding: 5rem 5%;
+    text-align: center;
+}
+
+.map-section h2 {
+    color: var(--primary-color);
+    margin-bottom: 2rem;
+}
+
+.map-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* Responsive Design for Contact Page */
+@media (max-width: 768px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        margin-top: 1rem;
+    }
+
+    .contact-info h2 {
+        font-size: 2rem;
+        padding-top: 1rem;
+    }
+
+    .contact-form-container {
+        margin-top: 3rem;
+        padding: 1rem;
+    }
+
+    .contact-content h1 {
+        font-size: 2rem;
+    }
+
+    .contact-content p {
+        font-size: 1rem;
+    }
+
+    .map-container iframe {
+        height: 300px;
+    }
+}
+
+/* Referral Page Styles */
+.referral-hero {
+    height: 60vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1579684385127-1ef15d508118?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--white);
+    margin-top: 60px;
+}
+
+.referral-content {
+    max-width: 800px;
+    padding: 0 1rem;
+}
+
+.referral-content h1 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.referral-content p {
+    font-size: 1.2rem;
+}
+
+.referral-info {
+    padding: 12rem 5% 5rem;
+    background-color: var(--light-gray);
+}
+
+.referral-info .container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.referral-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.referral-text h2 {
+    color: var(--primary-color);
+    margin-bottom: 2rem;
+}
+
+.referral-text p {
+    margin-bottom: 2rem;
+    line-height: 1.6;
+}
+
+.process-steps {
+    margin-top: 3rem;
+}
+
+.step {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 2rem;
+}
+
+.step-number {
+    width: 40px;
+    height: 40px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    margin-right: 1rem;
+    flex-shrink: 0;
+}
+
+.step-content h3 {
+    color: var(--primary-color);
+    margin-bottom: 0.5rem;
+}
+
+.step-content p {
+    margin-bottom: 0;
+}
+
+.referral-form-container {
+    background-color: var(--white);
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.referral-form-container h2 {
+    color: var(--primary-color);
+    margin-bottom: 2rem;
+}
+
+.form-section {
+    margin-bottom: 2rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid #eee;
+}
+
+.form-section:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.form-section h3 {
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    font-size: 1.2rem;
+}
+
+.referral-form .form-group {
+    margin-bottom: 1.5rem;
+}
+
+.referral-form label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--primary-color);
+    font-weight: 500;
+}
+
+.referral-form input,
+.referral-form textarea {
+    width: 100%;
+    padding: 0.8rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+    transition: border-color 0.3s ease;
+}
+
+.referral-form input:focus,
+.referral-form textarea:focus {
+    outline: none;
+    border-color: var(--primary-color);
+}
+
+.referral-form textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+.referral-cta {
+    text-align: center;
+    padding: 5rem 5%;
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+.referral-cta h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.referral-cta p {
+    font-size: 1.2rem;
+    margin-bottom: 2rem;
+}
+
+/* Responsive Design for Referral Page */
+@media (max-width: 768px) {
+    .referral-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .referral-content h1 {
+        font-size: 2rem;
+    }
+
+    .referral-content p {
+        font-size: 1rem;
+    }
+
+    .referral-cta h2 {
+        font-size: 2rem;
+    }
+
+    .referral-cta p {
+        font-size: 1rem;
+    }
+
+    .referral-info {
+        padding: 8rem 5% 3rem;
+    }
+}
+
+/* FAQ Page Styles */
+.faq-section {
+    padding: 12rem 5% 5rem;
+    background-color: var(--light-gray);
+}
+
+.faq-section .container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.faq-content {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 4rem;
+    align-items: start;
+}
+
+.faq-text {
+    padding-top: 2rem;
+}
+
+.faq-text h2 {
+    color: var(--primary-color);
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    font-weight: 250;
+    max-width: 400px;
+}
+
+.faq-text p {
+    font-size: 1.2rem;
+    color: var(--text-color);
+    line-height: 1.6;
+    max-width: 400px;
+}
+
+.faq-grid {
+    display: grid;
+    gap: 0;
+    padding-top: 8rem;
+    max-width: 800px;
+}
+
+.faq-item {
+    background-color: var(--white);
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+    margin-bottom: 1.5rem;
+}
+
+.faq-item:last-child {
+    margin-bottom: 0;
+}
+
+.faq-question {
+    padding: 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.faq-question:hover {
+    background-color: rgba(168, 165, 138, 0.05);
+}
+
+.faq-question h3 {
+    margin: 0;
+    color: var(--primary-color);
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.toggle-icon {
+    font-size: 1.2rem;
+    color: var(--primary-color);
+    transition: transform 0.3s ease;
+}
+
+.faq-answer {
+    padding: 0 1.5rem;
+    max-height: 0;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.faq-item.active .faq-answer {
+    padding: 1.5rem;
+    max-height: 500px;
+    border-top: 1px solid rgba(0,0,0,0.1);
+}
+
+.faq-item.active .toggle-icon {
+    transform: rotate(45deg);
+}
+
+.faq-answer p {
+    margin-bottom: 1rem;
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+.faq-answer ul {
+    list-style-type: none;
+    padding-left: 1.5rem;
+}
+
+.faq-answer ul li {
+    margin-bottom: 0.5rem;
+    position: relative;
+    font-size: 0.95rem;
+}
+
+.faq-answer ul li:before {
+    content: "•";
+    color: var(--primary-color);
+    position: absolute;
+    left: -1.5rem;
+}
+
+@media (max-width: 768px) {
+    .faq-section {
+        padding: 8rem 5% 3rem;
+    }
+
+    .faq-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .faq-text {
+        padding-top: 0;
+    }
+
+    .faq-text h2 {
+        font-size: 2rem;
+        max-width: 300px;
+    }
+
+    .faq-text p {
+        font-size: 1.1rem;
+        max-width: 100%;
+    }
+
+    .faq-grid {
+        padding-top: 4rem;
+    }
+
+    .faq-question h3 {
+        font-size: 0.95rem;
+    }
+
+    .faq-answer p,
+    .faq-answer ul li {
+        font-size: 0.9rem;
+    }
+}
+
+.contact-intro {
+    max-width: 800px;
+    margin: 0 auto 4rem;
+    text-align: center;
+}
+
+.contact-intro h2 {
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+}
+
+.contact-intro p {
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.contact-intro a {
+    color: var(--primary-color);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.contact-intro a:hover {
+    color: var(--primary-dark);
+}
+
+@media (max-width: 768px) {
+    .contact-section {
+        padding: 6rem 5% 5rem;
+    }
+
+    .contact-intro {
+        margin-bottom: 2rem;
+        padding: 0 1rem;
+    }
+
+    .contact-intro h2 {
+        font-size: 1.5rem;
+    }
+
+    .contact-intro p {
+        font-size: 1rem;
+    }
+}
+
+/* Physiotherapy Section */
+.physiotherapy-section {
+    padding: 4rem 5%;
+    background-color: var(--white);
+}
+
+.physiotherapy-content {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.physiotherapy-content h2 {
+    color: var(--primary-color);
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    text-align: left;
+    font-weight: 300;
+}
+
+.physiotherapy-content p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: var(--text-color);
+    max-width: 400px;
+}
+
+@media (max-width: 768px) {
+    .physiotherapy-section {
+        padding: 3rem 5%;
+    }
+
+    .physiotherapy-content h2 {
+        font-size: 2rem;
+        font-weight: 300;
+    }
+
+    .physiotherapy-content p {
+        font-size: 1rem;
+        max-width: 100%;
+    }
+}
+
+.referral-form-section {
+    padding: 3rem 5%;
+    background-color: var(--white);
+}
+
+.referral-form-section .container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.referral-form-container {
+    background-color: var(--light-gray);
+    padding: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+.referral-form-container h2 {
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+}
+
+.form-section {
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid #eee;
+}
+
+.form-section:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.form-section h3 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+}
+
+.referral-form .form-group {
+    margin-bottom: 1rem;
+}
+
+.referral-form label {
+    display: block;
+    margin-bottom: 0.3rem;
+    color: var(--primary-color);
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+.referral-form input,
+.referral-form textarea {
+    width: 100%;
+    padding: 0.6rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 0.95rem;
+    transition: border-color 0.3s ease;
+}
+
+.referral-form textarea {
+    height: 80px;
+    resize: vertical;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+.checkbox-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+    margin-top: 0.3rem;
+}
+
+.checkbox-item {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.checkbox-item input[type="checkbox"] {
+    width: 1rem;
+    height: 1rem;
+    margin: 0;
+    cursor: pointer;
+}
+
+.checkbox-item label {
+    margin: 0;
+    cursor: pointer;
+    font-size: 0.95rem;
+    color: #333;
+}
+
+.checkbox-item input[type="text"] {
+    width: 150px;
+    padding: 0.4rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    margin-left: 0.5rem;
+}
+
+.checkbox-item input[type="text"]:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.1);
+}
+
+@media (max-width: 768px) {
+    .referral-form-section {
+        padding: 2rem 5%;
+    }
+
+    .referral-form-container {
+        padding: 1rem;
+    }
+
+    .referral-form-container h2 {
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+    }
+
+    .form-section {
+        margin-bottom: 1rem;
+        padding-bottom: 1rem;
+    }
+
+    .form-section h3 {
+        font-size: 1rem;
+        margin-bottom: 0.8rem;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0.8rem;
+    }
+
+    .checkbox-group {
+        gap: 0.5rem;
+    }
+    
+    .checkbox-item label {
+        font-size: 0.9rem;
+    }
+
+    .checkbox-item input[type="text"] {
+        width: 120px;
+        font-size: 0.85rem;
+    }
+}
+
+.referral-form {
+    font-family: Arial, sans-serif;
+}
+
+.referral-form input,
+.referral-form textarea,
+.referral-form select,
+.referral-form label,
+.referral-form h2,
+.referral-form h3 {
+    font-family: Arial, sans-serif;
+}
+
+.referral-form-container h2 {
+    color: var(--primary-color);
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+    font-family: Arial, sans-serif;
+}
+
+.form-section h3 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+    font-size: 1.1rem;
+    font-family: Arial, sans-serif;
+}
+
+.referral-form label {
+    display: block;
+    margin-bottom: 0.3rem;
+    color: var(--primary-color);
+    font-weight: 500;
+    font-size: 0.95rem;
+    font-family: Arial, sans-serif;
+}
+
+.referral-form input,
+.referral-form textarea {
+    width: 100%;
+    padding: 0.6rem;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 0.95rem;
+    transition: border-color 0.3s ease;
+    font-family: Arial, sans-serif;
+}
+
+.checkbox-item label {
+    margin: 0;
+    cursor: pointer;
+    font-size: 0.95rem;
+    color: #333;
+    font-family: Arial, sans-serif;
+}
+
+.checkbox-item input[type="text"] {
+    width: 150px;
+    padding: 0.4rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    margin-left: 0.5rem;
+    font-family: Arial, sans-serif;
+} 
